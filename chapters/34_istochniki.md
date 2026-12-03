@@ -465,3 +465,9 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение декабря 2026: обучение сотрудников длительного ухода (03.12.2026)
+
+<a id="src-reno-ltc-training-2026"></a>
+
+**Reno N., Nowell L., Risling T.** Virtual Reality and Artificial Intelligence-Driven Training Interventions in Long-Term Care: A Scoping Review. *Innovation in Aging*, igag132. Принятая рукопись опубликована онлайн 17.11.2026. [Страница издателя](https://academic.oup.com/innovateage/advance-article/doi/10.1093/geroni/igag132/9081223) · [DOI](https://doi.org/10.1093/geroni/igag132). По аннотации издателя: обзор объёма и характера исследований, не метаанализ; 6 эмпирических работ, преимущественно о VR и AR. Непосредственно про ИИ изучались аватары. Для § 14.5: основания проверять перенос навыка отдельно от удовлетворённости тренажёром, не оценка его эффективности в российских ДСО.
