@@ -465,3 +465,9 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение декабря 2026: как подсказка модели влияет на оценку риска падения (04.12.2026)
+
+<a id="src-sharma-fall-prediction-2026"></a>
+
+**Sharma Y., Adeli V., Taati B., Mansfield A., Mihailidis A., Patterson K. K., Iaboni A.** Impact of an AI-Based Fall Prediction Algorithm on Physiotherapists’ Fall Predictions for Long-Term Care Residents: Observational Study. *JMIR Aging*, 2026;9:e91740. Опубликовано 3 декабря 2026 года. [Полный текст](https://aging.jmir.org/2026/1/e91740) · [DOI](https://doi.org/10.2196/91740). Для § 12.3: исследование оценок специалистов до и после подсказки, не испытание профилактики падений.
