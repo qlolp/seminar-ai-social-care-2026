@@ -465,3 +465,9 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение декабря 2026: стендовая проверка голосового черновика
+
+<a id="src-ke-ambient-scribes-2026"></a>
+
+**Ke Y., Liew J. C. K., Yap C. и соавт.** Ambient digital scribes in health care: a scoping review and evaluation checklist. *The Lancet Digital Health*, 101109. Опубликовано онлайн 27.11.2026. [DOI](https://doi.org/10.1016/j.landig.2026.101109) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43103916/). Поиск в четырёх базах до 10.02.2026; 52 англоязычных эмпирических исследования, четыре рандомизированных. Предложенный перечень REDI-ADS разделяет стендовую проверку и оценку внедрения; перспективная валидация ещё нужна. Обзор не даёт оценки эффекта для российских ДСО. В § 9.4 условия учебной записи и критерий остановки предложены для местного пилота и не являются требованиями REDI-ADS.
