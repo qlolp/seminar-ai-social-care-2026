@@ -465,3 +465,9 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение декабря 2026: проверка безопасности обучения с ИИ (09.12.2026)
+
+<a id="src-abad-valle-genai-education-2026"></a>
+
+**Abad-Valle J. и соавт.** Effectiveness of generative artificial intelligence-supported educational interventions on knowledge and learning outcomes in nursing students: a systematic review and meta-analysis. *BMC Nursing*, 04.12.2026. [DOI и страница издателя](https://doi.org/10.1186/s12912-026-05753-y) · [Полный текст принятой статьи](https://link.springer.com/content/pdf/10.1186/s12912-026-05753-y_reference.pdf). Ранняя рецензированная версия Article in Press, до окончательной редакционной обработки. Проверено 09.12.2026 по аннотации, методам, результатам и ограничениям полного текста. Протокол зарегистрирован ретроспективно; ни одно включённое исследование не имело низкого общего риска систематической ошибки. Для § 14.4: отсутствие измерений вреда не подтверждает безопасность; местный журнал учебных ошибок предложен докладом, а не проверен этим метаанализом.
