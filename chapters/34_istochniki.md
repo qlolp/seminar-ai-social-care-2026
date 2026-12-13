@@ -465,3 +465,9 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение декабря 2026: путь голосовой заметки до журнала (13.12.2026)
+
+<a id="src-hussein-clara-2026"></a>
+
+**Hussein A. Z. et al.** Assessing the impact of a point-of-care AI-based conversational documentation assistant: design and evaluation of a socio-technical system in long-term care. *i-com*. Опубликовано 10.12.2026; полевой этап 24–29.11.2025. [DOI](https://doi.org/10.1515/icom-2026-0031) · [Полный текст](https://www.degruyterbrill.com/document/doi/10.1515/icom-2026-0031/html). Проверено 13.12.2026: §§ 3.3.3, 3.4, 5.6. Разведочный пилот; сравнение с фиксированным порядком, возможны эффекты новизны. Переносимость на российские ДСО не установлена. Для § 9.4; проверка пути заметки — рекомендация авторов доклада.
