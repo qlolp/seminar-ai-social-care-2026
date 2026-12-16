@@ -471,3 +471,10 @@
 <a id="src-abad-valle-genai-education-2026"></a>
 
 **Abad-Valle J. и соавт.** Effectiveness of generative artificial intelligence-supported educational interventions on knowledge and learning outcomes in nursing students: a systematic review and meta-analysis. *BMC Nursing*, 04.12.2026. [DOI и страница издателя](https://doi.org/10.1186/s12912-026-05753-y) · [Полный текст принятой статьи](https://link.springer.com/content/pdf/10.1186/s12912-026-05753-y_reference.pdf). Ранняя рецензированная версия Article in Press, до окончательной редакционной обработки. Проверено 09.12.2026 по аннотации, методам, результатам и ограничениям полного текста. Протокол зарегистрирован ретроспективно; ни одно включённое исследование не имело низкого общего риска систематической ошибки. Для § 14.4: отсутствие измерений вреда не подтверждает безопасность; местный журнал учебных ошибок предложен докладом, а не проверен этим метаанализом.
+
+
+## Дополнение декабря 2026: ошибки в отчётах учебного ИИ-разбора (16.12.2026)
+
+<a id="src-suh-debriefing-errors-2026"></a>
+
+**Suh E. E., Lee D., Yoo M., Eun J., Lim H., Kim E.-M., Jeong Y.** Exploring changes in nursing students’ conversational performance in an LLM-based virtual patient simulation with AI-generated debriefing: a single-arm pretest-posttest study. *Frontiers in Medicine*, 13, 1991054. Публикация 15.12.2026. [Оригинал](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1991054/full) · [DOI](https://doi.org/10.3389/fmed.2026.1991054). Проверено 16.12.2026 по методам, § 3.5.1 и § 4.7. Корейские студенты, повторение того же сценария; нет контрольной группы и последующего наблюдения. Проверка точности обратной связи одним исследователем. Для § 14.4: разные единицы подсчёта ошибок; выводы об эффективности в российских ДСО не делаются.
