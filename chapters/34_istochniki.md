@@ -465,3 +465,9 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение декабря 2026: управляемость звуковых напоминаний
+
+<a id="src-vandervaart-hyodol-interruptions-2026"></a>
+
+**van der Vaart R., van Herwijnen E.F., van Leeuwen M.M., de Witte L.P.** Usability of Socially Assistive Robot Hyodol in Dutch Residential Dementia Care: Exploratory Multiphase Study. *JMIR Formative Research*, 2026;10:e107012. Опубликовано 16.12.2026; [полный текст](https://formative.jmir.org/2026/1/e107012/) · [DOI](https://doi.org/10.2196/107012). Проверено 18.12.2026. Три фазы в 2024–2025 годах; небольшая удобная выборка, один наблюдатель, участие сопровождающих и возможный эффект новизны. Эффективность не оценивалась. Испытанная версия без ChatGPT; финансирование и конфликты интересов не заявлены. Для § 13.4: наблюдаемые помехи от уведомлений, не результат для российских ДСО.
