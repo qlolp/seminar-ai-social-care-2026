@@ -465,3 +465,9 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение декабря 2026: принадлежность показаний датчика
+
+<a id="src-cheng-mattress-attribution-2026"></a>
+
+**Cheng C-Y, Hsieh C-Y, Chou M-Y, Su Y-E, Chang I-C.** Evaluating Mattress-Derived Passive Sensing as a Supplement to Comprehensive Geriatric Assessment in Long-Term Care: Retrospective Cohort Study. *JMIR mHealth and uHealth*, 14.12.2026;14:e107578. [Полный текст, DOI 10.2196/107578](https://mhealth.jmir.org/2026/1/e107578). Одно учреждение, ретроспективная внутренняя проверка, без оценки влияния на уход. 52,4% относится только к исходным человеко-дням с проверяемой принадлежностью записи, а не ко всей когорте. Двое авторов связаны с ИТ-компанией Digiter, получавшей оплату за отдельные ИТ-услуги от производителя датчика; характер связи раскрыт в статье. Проверено 15.12.2026. Для § 15.2.
