@@ -465,3 +465,9 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение декабря 2026: ожидания до внедрения
+
+<a id="src-ho-preimplementation-trust-2026"></a>
+
+**Ho C., Gonçalves J., Bak V., Pridmore J.** Building trust in AI pre-implementation: A case study of residential dementia care home. *Digital Health*, 2026;12. Опубликовано 02.12.2026. [DOI](https://doi.org/10.1177/20552076261510273) · [окончательная версия издателя в университетском репозитории](https://pure.eur.nl/files/279631804/ho-et-al-2026-building-trust-in-ai-pre-implementation-a-case-study-of-residential-dementia-care-home.pdf). Полный текст проверен 19.12.2026. Интервью 20.02–02.05.2025; целевой отбор с учётом доступности, одно учреждение, жители, способные участвовать в интервью; тяжёлые когнитивные нарушения могли быть недопредставлены. Вопросы интервью предварительно не апробированы; устойчивое доверие, безопасность и эффект работающей системы не измерялись. Финансирование: Horizon Europe, SEISMEC, 101135884; конфликты интересов не заявлены. Для § 18.1; с эффективностью тренажёра не связано.
