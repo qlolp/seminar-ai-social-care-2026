@@ -465,3 +465,9 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение декабря 2026: проверка черновиков записей об уходе (01.12.2026)
+
+<a id="src-kletter-care-documentation-2026"></a>
+
+**Kletter R., Hirschmanner M., Frijns H. A., Mayer-Haas E., Koeszegi S. T.** Developing an LLM-based documentation support system with care workers: a Research through Design study. *Frontiers in Digital Health*, 8:1972601, 25.11.2026. DOI: [10.3389/fdgth.2026.1972601](https://doi.org/10.3389/fdgth.2026.1972601). [Полный текст издателя](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1972601/pdf), §§ 3–4, рисунок 5, таблица 6. Исследование разработки прототипа в австрийских домах ухода. Пропорции фрагментов усреднены по 17 размеченным взаимодействиям. Не исследование экономии времени и не норматив.
