@@ -465,3 +465,9 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение декабря 2026: цифровая альтернатива без ИИ и охват пилота (25.12.2026)
+
+<a id="src-jansen-teledentistry-2026"></a>
+
+**Jansen P., Griga J. H., Brokmann J. C., Rademacher S., Göttgens F., Hertwig M., Jansen E. E., Braun A.** Nurse-Assisted Teledentistry for Dental Teletriage in Nursing Home Residents: Feasibility and Acceptability Study. *JMIR Human Factors*, 2026;13:e105094. Опубликовано 23.12.2026. [DOI](https://doi.org/10.2196/105094) · [Оригинальная статья в PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13898774/). Проверено 25.12.2026 по полному тексту, включая методы, результаты и ограничения. Наблюдения: декабрь 2024 — август 2025, один дом ухода в Ахене; второй приглашённый дом отказался. Из 43 подходящих жителей включены 11, завершили обследование 10; анкеты получены от 7. Анализ 320 зубных позиций не учитывал зависимость наблюдений внутри человека; для начального кариеса чувствительность 54,5% (95% ДИ 28,0–78,7%). Это предварительная оценка выполнимости и диагностического согласия, не доказательство долгосрочной пользы, экономии или эффекта ИИ. Оборудование предоставила Dentsply Sirona; финансирование CareConnect — GKV-Spitzenverband, конфликты интересов авторами не заявлены. Для § 23.2: пример цифрового маршрута с врачом и ограниченного охвата; предложенный порядок выбора пилота — рекомендация доклада.
