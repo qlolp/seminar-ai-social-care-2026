@@ -465,3 +465,9 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение декабря 2026: качество проверки черновиков человеком (12.12.2026)
+
+<a id="src-moodley-review-quality-2026"></a>
+
+**Moodley C., Moodley D.** Human-augmented collective intelligence: a consolidated framework for the design, evaluation and governance of aI in health and social care. *Frontiers in Digital Health*, 8, 2020440. Опубликовано 11.12.2026. [DOI](https://doi.org/10.3389/fdgth.2026.2020440) · [Полный текст](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.2020440/full). Проверено 12.12.2026: таблица 2 (P2.1–P2.2), разделы 4, 5, 7 и раскрытие интересов. Теоретическая рамка, не испытание эффективности; показатели не валидированы и порогов не задают. Авторы работают у разработчика ИИ для британского здравоохранения и социальной помощи; применимость к другим системам не проверена. Для § 16.1; способ проверки административных сводок — рекомендация авторов доклада.
