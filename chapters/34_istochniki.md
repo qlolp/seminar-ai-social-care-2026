@@ -465,3 +465,13 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение декабря 2026: проверка объяснений и вопросов ИИ (05.12.2026)
+
+<a id="src-spb-eirc-explanations-2026"></a>
+
+**Администрация Санкт-Петербурга.** «Александр Беглов: В Петербурге запущен уникальный ИИ-ассистент — цифровой помощник по жилищно-коммунальным услугам». 03.12.2026. [Официальное сообщение](https://www.gov.spb.ru/press/governor/323791/). Проверено 05.12.2026. Описание тестового сервиса ЕИРЦ, не независимый замер точности, доступности или экономии времени. Для § 6.1; чужая отрасль не подтверждает результат в ДСО.
+
+<a id="src-zhao-palliative-language-2026"></a>
+
+**Zhao Y., Zhang J., Low W. Y.** Ethical reflection on AI-generated assessment language in palliative care in social work: An exploratory study from Mainland China. *Palliative & Supportive Care*, 24, e317. Опубликовано онлайн 01.12.2026. [Оригинальная статья и полный текст](https://doi.org/10.1017/S1478951526104386). Проверено 05.12.2026. Оценки трёх исследователей и трёх социальных работников; одна платформа, без оценки пациентами и семьями. Для § 18.3; мнение экспертов о тексте не является измерением клинического эффекта.
