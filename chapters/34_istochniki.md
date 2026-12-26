@@ -465,3 +465,13 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение декабря 2026: срок поддержки защиты архива (07.12.2026)
+
+<a id="src-ai-cryptography-statement-2026"></a>
+
+**OpenAI; Anthropic.** Joint statement on recent advances in cryptography. 05.12.2026. [Текст OpenAI](https://openai.com/index/joint-statement-recent-advances-cryptography/) · [Текст Anthropic](https://www.anthropic.com/news/joint-statement-cryptography). Совместное заявление разработчиков о результатах испытаний невыпущенных моделей. Методы и точные сроки обнаружения не раскрыты; независимая воспроизводимость по публикации недоступна. Авторы не заявляют о непосредственной угрозе населению; постквантовые стандарты NIST, по их сообщению, не затронуты. Это не исследование эффективности ухода и не свидетельство компрометации российских средств защиты. Проверено по обеим страницам 07.12.2026; для § 21.4.
+
+<a id="src-nsa-crypto-lifecycle-2026"></a>
+
+**National Security Agency.** NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems. 02.12.2026. [Официальное сообщение](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/). Рекомендации владельцам, операторам и поставщикам National Security Systems США: учёт криптографических зависимостей, обновляемость подписей прошивок и аппаратных корней доверия, план перехода и поддержка смены алгоритмов. Проверено 07.12.2026 по тексту сообщения; связанный PDF рекомендаций получить не удалось, на его содержание доклад не ссылается. Требования CNSA 2.0 не представлены как российские нормы. Сопоставление срока конфиденциальности со сроком поддержки и проверка учебного архива — рекомендации доклада, не результаты испытания в ДСО. Для § 21.4.
