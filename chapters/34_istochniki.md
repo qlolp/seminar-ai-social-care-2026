@@ -465,3 +465,9 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение декабря 2026: управление диалогом и записью (27.12.2026)
+
+<a id="src-ma-reddi-2026"></a>
+
+**Ma Y., Zou Q., Guan Z., Je S.** REDDI: Exploring the Everyday Uses and Roles of a Conversational Agent in Residential Care. *arXiv*, 2612.36299v1, размещено 22.12.2026. [Описание и версия](https://arxiv.org/abs/2612.36299v1) · [полный текст, §§ 5.2–5.5, 6, 7–9](https://arxiv.org/pdf/2612.36299v1) · [DOI препринта](https://doi.org/10.48550/arXiv.2612.36299). Проверено 27.12.2026. Препринт без подтверждённого рецензирования; одно учреждение, краткий описательный период, целевой набор участников, наблюдение только утром, неоднозначная атрибуция общих устройств. Источник для § 13.3: опыт использования и управляемости интерфейса, не измерение эффекта на здоровье, одиночество либо нагрузку работников.
