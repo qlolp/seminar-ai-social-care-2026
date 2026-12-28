@@ -465,3 +465,9 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение декабря 2026: смысл кодов и границы поискового дополнения (28.12.2026)
+
+<a id="src-rahman-interrai-codebook-2026"></a>
+
+**Rahman M., Dissanayake Adikaramge D. M., Wanniarachchi V., Hikaka J., Kerse N., Warren J.** Automated Clinical Summary Generation from interRAI Assessments Using Large Language Models: A Multi-Method Evaluation of Quality, Safety, and Equity. Препринт arXiv:2612.34436v1, 21.12.2026. [Карточка](https://arxiv.org/abs/2612.34436v1) · [Полный текст](https://arxiv.org/html/2612.34436v1). Проверено 28.12.2026: §§ 3.3–3.8, таблица 3, §§ 4.3 и 5.6. Для § 15.3: раскрытие кодов по словарю и поиск по справочнику — разные способы подготовки данных. Эксперимент не проверял внедрение в рабочем процессе; экспертная оценка была ограничена домашним уходом.
