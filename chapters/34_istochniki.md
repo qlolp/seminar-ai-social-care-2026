@@ -465,3 +465,13 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение декабря 2026: от технического показателя к результату ухода (29.12.2026)
+
+<a id="src-narvaez-xai-care-2026"></a>
+
+**Narvaez R. A., Al-Mahdaly A. A., Topacio R., Ferrer M.** Explainable Artificial Intelligence in Person-Centred Nursing Decision-Making for Fundamental Care: A Scoping Review of Transparency, Patient Participation and Human Oversight. *Journal of Advanced Nursing*. Первая онлайн-публикация 27.12.2026. [DOI и полный текст издателя](https://doi.org/10.1111/jan.70870) · [PubMed 43244268](https://pubmed.ncbi.nlm.nih.gov/43244268/). Сверены методы, §§ 5.1–5.3 и таблицы 2–3, 29.12.2026. Карта 28 разнородных работ; поиск до 20.08.2026, протокол не зарегистрирован публично. Не оценка суммарного эффекта и не подтверждение клинической пользы; четыре работы с непосредственным участием медсестёр, разные задачи. Для § 12.2.
+
+<a id="src-xie-excretion-care-2026"></a>
+
+**Xie Z., Deng Y., Martin-Payo R., Qiu M., Zhu M., Zhang F.** Intelligent Excretion Care Technology Advancements for Disabled Older Adults: A Scoping Review. *Journal of Advanced Nursing*. Первая онлайн-публикация 23.12.2026. [DOI и аннотация издателя](https://doi.org/10.1111/jan.70852) · [PubMed 43234990](https://pubmed.ncbi.nlm.nih.gov/43234990/) · [протокол OSF](https://doi.org/10.17605/OSF.IO/R7KQS). Сверено 29.12.2026 по аннотации, не полному тексту; 26 работ, поиск англо- и китайскоязычных публикаций в шести базах 21.09.2025. Недостаток качественных клинических данных и обобщаемости, не оценка эффективности конкретной модели робота или ИИ. Для § 23.5.
