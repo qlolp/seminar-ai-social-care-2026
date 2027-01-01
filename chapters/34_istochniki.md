@@ -465,3 +465,9 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение декабря 2026: доказательность исследований роботов в уходе (22.12.2026)
+
+<a id="src-kim-jeon-care-robots-2026"></a>
+
+**Kim G., Jeon J.** Care Robots as Emerging Health Technologies: Systematic Review and Meta-Analysis of Randomized Controlled Trials. *Journal of Medical Internet Research*, 28, e95232. Опубликовано 30.06.2026. [Полный текст издателя](https://www.jmir.org/2026/1/e95232/) · DOI: 10.2196/95232. Для § 23.6: сводный анализ разных устройств и популяций, оценка GRADE и интервалы прогноза. Проверено по оригиналу 22.12.2026; не новая публикация декабря.
