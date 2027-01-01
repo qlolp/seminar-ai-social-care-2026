@@ -465,3 +465,10 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+
+## Дополнение декабря 2026: одиночество и живой контакт (16.12.2026)
+
+<a id="src-withpepper-2026"></a>
+
+**Domènech S., Infiesta N., Albarrán A., Infiesta J. L., Rojano I Luque X.** Impact of a social assistive robot on loneliness, depression and wellbeing in nursing homes: A randomized clinical trial (WITHPEPPER). *Revista Española de Geriatría y Gerontología*, 101880. Онлайн 08.12.2026. [DOI](https://doi.org/10.1016/j.regg.2026.101880) · [Аннотация авторов в PubMed](https://pubmed.ncbi.nlm.nih.gov/43154918/). Сверено 16.12.2026 по аннотации; полный текст не использован. Короткое исследование с отбором участников и контролем в виде обычного ухода; не сравнивает роботизированное занятие с сопоставимым занятием без устройства. Для § 23.5.
