@@ -465,3 +465,9 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение декабря 2026: датчики подъёма с кровати (12.12.2026)
+
+<a id="src-lee-bed-exit-alerts-2026"></a>
+
+**Lee S.-C., Wu S.-L., Yeh H.-C., Chou S.-S., Lin L.-H., Huang C.-Y., Chen L.-K.** Motion-Sensing Smart Mattress for Fall Prevention in Inpatient and Long-Term Care Settings: Exploratory Evaluation of Hospital-Wide Implementation in a Community Hospital. *Journal of Medical Internet Research*. 2026;28:e104762. 11.12.2026. DOI: [10.2196/104762](https://doi.org/10.2196/104762). [Полный текст издателя](https://www.jmir.org/2026/1/e104762). Ретроспективное сравнение до и после внедрения в одной больнице: 3 672 человека, 5 504 поступления, 97 зарегистрированных падений. После поправки на возраст, пол и тип отделения отношение частот составило 1,055 (95% ДИ 0,665–1,674) для всех падений и 0,734 (0,327–1,647) для падений у кровати. Оба интервала включают 1; результат не доказывает ни снижение частоты, ни отсутствие эффекта. Это совокупные оценки для больницы, не отдельный эффект для дома ухода.
