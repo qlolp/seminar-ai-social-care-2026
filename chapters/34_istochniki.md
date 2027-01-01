@@ -465,3 +465,9 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение декабря 2026: что показывает автоматический контрольный звонок (10.12.2026)
+
+<a id="src-chin-checkin-calls-2026"></a>
+
+**Chin H., Choi S., Park J.** Who Engages and What They Disclose in AI Check-In Calls for Older Adults: Retrospective Cohort Mixed Methods Observational Study. *Journal of Medical Internet Research*, 07.12.2026;28:e109721. DOI: [10.2196/109721](https://doi.org/10.2196/109721). [Полный текст](https://www.jmir.org/2026/1/e109721/). Таблица 1: 233 159 звонков у 18 244 получателей после исключения непригодных записей. Службы и состав получателей различались; наблюдательный дизайн и анализ расшифровок не позволяют приписать различия модели или переносить результат на российский стационар.
