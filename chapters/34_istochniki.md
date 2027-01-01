@@ -465,3 +465,9 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение января 2027: местные условия внедрения и оценка пилота (01.01.2027)
+
+<a id="src-gyllenhammar-implementation-2026"></a>
+
+**Gyllenhammar D., Swillens J., Nygren J., Larsson I., Sandholm V., Balazadeh K., Johansson S., Svedberg P.** Motives, Facilitators, Barriers, and Outcomes in the Process of Implementing AI in Health Care: Scoping Review. *Journal of Medical Internet Research*, 28, e103232. Опубликовано 30.12.2026. [Оригинал издателя](https://www.jmir.org/2026/1/e103232/) · [DOI](https://doi.org/10.2196/103232) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43258128/). Проверено 01.01.2027 по методам, таблице 7 и обсуждению оригинала. Обзор характера исследований, не метаанализ эффективности; преимущественно страны с высоким доходом, англоязычные публикации, поиск по 20.03.2025. Методологическое качество работ формально не оценивали; слово «empirical» и его синонимы в поиске могли сузить охват. Для § 16.1: описание местной адаптации и границы переноса результата; история организационных изменений предложена докладом, а не проверена авторами обзора.
