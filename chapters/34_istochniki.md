@@ -465,3 +465,9 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение декабря 2026: границы внешней проверки модели (08.12.2026)
+
+<a id="src-luque-referral-validation-2026"></a>
+
+**Luque-Reigal N. et al.** Analysis of Deep Learning Models for Emergency Referral Decisions in Aging Residents Managed via Telemedicine: Clinical Validation Study. *JMIR Aging*, 2026;9:e94314. Опубликовано 07.12.2026; препринт — 27.02.2026. [Оригинальная статья](https://aging.jmir.org/2026/1/e94314) · [DOI](https://doi.org/10.2196/94314). Раздел Results / Overview ограничивает внешнюю проверку уровнем исходов, без смены популяции; Discussion требует дальнейшей проверки. Численные оценки аннотации и таблиц расходятся, поэтому доклад не использует их как показатели эффективности. Проверено 08.12.2026; для § 15.4.
