@@ -465,3 +465,9 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение декабря 2026: от запуска к повседневному использованию
+
+<a id="src-pouzols-routine-use-2026"></a>
+
+**Pouzols S., Solano-Araujo R., Mittaz C. et al.** Implementation of an AI based CDSS for detection of risk of HAPI: a quasi-experimental pre-post hybrid type II study. *Frontiers in Health Services*. 2026;6:1880579. Опубликовано 11.12.2026. [DOI: 10.3389/frhs.2026.1880579](https://doi.org/10.3389/frhs.2026.1880579). Для § 16.5: методы и результаты внедрения в девяти отделениях одной больницы; группе контроля систему не предоставляли. Эти данные не оценивают качество ухода в ДСО.
