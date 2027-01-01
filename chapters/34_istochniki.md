@@ -465,3 +465,10 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение декабря 2026: разбор несогласия с подсказкой (24.12.2026)
+
+<a id="src-narvaez-override-2026"></a>
+
+**Narvaez R. A., Al-Mahdaly A. A., Topacio R., Peco R. A., Ferrer M.** Clinical Override in Artificial Intelligence–Supported Nursing Practice: A Scoping Review. *Journal of Nursing Scholarship*, 59(1), e70165. Первая онлайн-публикация 22.12.2026; выпуск 2027 года. [DOI и полный текст издателя](https://doi.org/10.1111/jnu.70165) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43229586/). Проверено 24.12.2026 по полному тексту Wiley, включая ограничения (§ 5.1). Обзор 20 эмпирических работ, поиск до 15.08.2026; внутренний протокол публично не зарегистрирован. Наблюдаемое поведение, симуляции и намерения не взаимозаменяемы; преобладает больничная помощь, длительный уход представлен недостаточно. Это карта реакций на расхождение с ИИ, не оценка величины эффекта и не испытание процедуры в ДСО. Для § 19.5; предлагаемая запись в журнале — рекомендация доклада.
+
