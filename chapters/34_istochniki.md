@@ -465,3 +465,9 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение декабря 2026: добровольное обсуждение советов ИИ (21.12.2026)
+
+<a id="src-zhu-chen-unspoken-ai-2026"></a>
+
+**Zhu Q., Chen L.** When AI-generated health information goes unspoken: a qualitative study of non-disclosure among patients with chronic conditions and physicians’ responses. *BMC Primary Care*. Публикация 19.12.2026. [Оригинал издателя](https://link.springer.com/article/10.1186/s12875-026-03693-9) · [DOI](https://doi.org/10.1186/s12875-026-03693-9). Ранняя принятая рецензируемая версия, до окончательной редакционной обработки. Проверено 21.12.2026 по методам, результатам и ограничениям полного текста. Целевая выборка, самоотчёты, нет наблюдения консультаций; пациенты и врачи не образуют связанные пары. Не включены никогда не использовавшие ИИ и люди с тяжёлыми когнитивными нарушениями. Возможны влияние формулировок интервью, смешение ИИ с обычным поиском и потери при переводе. Для § 18.4: добровольность обсуждения и приватность; улучшение ухода не измерялось.
