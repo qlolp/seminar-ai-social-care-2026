@@ -465,3 +465,9 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение декабря 2026: масштаб пилота и прогноз экономии (06.12.2026)
+
+<a id="src-lenobl-lighting-pilot-2026"></a>
+
+**Дрозденко А. Ю., губернатор Ленинградской области.** Сообщение об испытании ИИ-регулирования уличного освещения. 05.12.2026, 10:04. [Публикация в официальном канале](https://max.ru/drozdenko_au_lo/AaJFBHYDBkE). Проверено 06.12.2026 по полному тексту. Заявление о пилоте и прогнозе экономии; независимая оценка и воспроизводимый расчёт не представлены. Для § 22.3; пример из дорожного хозяйства не подтверждает эффект в социальном обслуживании.
