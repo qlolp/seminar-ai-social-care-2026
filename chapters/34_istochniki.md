@@ -465,3 +465,9 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение декабря 2026: время ответа в голосовом интерфейсе (20.12.2026)
+
+<a id="src-wairagkar-response-time-2026"></a>
+
+**Wairagkar M., Raposo de Lima M., Serban A.-I., Amador Diaz Lopez J. C., Harrison M., Daniels S., Nilforooshan R., Barnaghi P., Vaidyanathan R.** Conversational Voice Agents for In-Home Well-Being Monitoring of People Living With Dementia: Longitudinal Observational Study. *JMIR Aging*, 9, e104189. Опубликовано 18.12.2026. [Полный текст издателя](https://aging.jmir.org/2026/1/e104189/) · [DOI](https://doi.org/10.2196/104189). Проверено 20.12.2026 по методам, результатам интервью и ограничениям. Малый домашний наблюдательный пилот в Великобритании, без контрольной группы; данные одного участника исключены, периоды наблюдения не означают непрерывного использования. Оценки тональности речи не подтверждают диагностику или предсказание ухудшения. Для § 13.2: доступность времени ответа и участие ухаживающего; местная проверка предложена докладом.
