@@ -465,3 +465,14 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+
+## Дополнение января 2027: поддержка персонала и перенос навыка общения (01.01.2027)
+
+<a id="src-han-nurse-friend-2026"></a>
+
+**Han J.-h., Baek G., Cha C.** Effects of an Artificial Intelligence Chatbot that Integrates Cognitive Behavioral Therapy on Burnout and Stress Responses Among Registered Nurses and Nursing Assistants: A Randomized Controlled Trial. *Journal of Nursing Management*, 2026, 9214421. 28.12.2026. [DOI](https://doi.org/10.1155/jonm/9214421) · [Полный текст, PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13916211/) · [Таблица 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC13916211/#tbl-0002). Две профессиональные страты, 114 распределённых и 112 проанализированных участников из больниц Южной Кореи; четыре недели, контроль — онлайн-материалы. Изменения баллов CBI, не показатели ухода или экономии; ограничения — самоотчёт, отсутствие ослепления, ретроспективная регистрация, небольшая выборка помощников, отсутствие последующего наблюдения.
+
+<a id="src-watkins-talk-with-ted-2026"></a>
+
+**Watkins V. J. et al.** Implementing an Artificial Intelligence Conversational Agent for Dementia Care Communication Training: Qualitative Findings From a Randomised Controlled Trial. *Dementia (London)*, онлайн 30.12.2026, 14713012261519924. [DOI](https://doi.org/10.1177/14713012261519924) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43255237/). Качественная часть испытания, 35 интервью в четырёх учреждениях через примерно четыре месяца; выводы о сообщённых воспоминаниях и изменениях практики, не независимая оценка поведения или исходов жителей. Прочитана авторская аннотация.
