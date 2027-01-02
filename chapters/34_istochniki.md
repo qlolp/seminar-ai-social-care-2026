@@ -465,3 +465,13 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение января 2027: тематический анализ обращений и границы делегирования (02.01.2027)
+
+<a id="src-yoon-family-needs-topics-2026"></a>
+
+**Yoon S., Davis N., Moise N., Kronish I. M., Alcantara C., Broadwell P., Mittelman M.** Social Support Needs Among Family Caregivers of People With Alzheimer Disease and Related Dementias: Qualitative Expert Panel Study Using Natural Language Processing. *JMIR Formative Research*, 10, e93684, 30.12.2026. [DOI](https://doi.org/10.2196/93684) · [Полный текст](https://pmc.ncbi.nlm.nih.gov/articles/PMC13926526/). Семь участников, анализ материала экспертного обсуждения 2019 года; частоты терминов не равны частотам потребностей. Предварительное исследование, а не испытание эффективности ИИ; связано с последующей программой поддержки (NCT03865498). Для § 15.4.
+
+<a id="src-li-nurse-genai-personas-2026"></a>
+
+**Li W., Li S., Tang Y., Zhang S., Zhang N., Liu H., Wang L.** Behavioral Personas of Generative Artificial Intelligence Use Among Clinical Nurses: A Qualitative Study. *Journal of Nursing Management*, 2026, 1884566, 31.12.2026. [DOI](https://doi.org/10.1155/jonm/1884566) · [Полный текст](https://pmc.ncbi.nlm.nih.gov/articles/PMC13930833/). Интервью 22 медицинских сестёр одной больницы; четыре аналитических типа, не популяционные оценки. Для § 19.4.
