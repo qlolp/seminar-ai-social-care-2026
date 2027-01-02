@@ -465,3 +465,9 @@
 <a id="src-lin-family-comms-burnout-2026"></a>
 
 **Lin Y.-Y., Shieh W.-Y., Tsai H.-H., Weng L.-C., Liu C.-Y., Lee J.-Y.** Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study. *International Journal of Nursing Studies*, 186, 105752. Опубликовано онлайн 13 ноября 2026 года, выпуск февраль 2027 года. [DOI](https://doi.org/10.1016/j.ijnurstu.2026.105752) · [Аннотация PubMed](https://pubmed.ncbi.nlm.nih.gov/43063885/). Квазиэксперимент в восьми домах ухода; выводы ограничены изученными показателями персонала.
+
+## Дополнение января 2027: точное совпадение и повторная попытка (02.01.2027)
+
+<a id="src-arcia-staging-agreement-2027"></a>
+
+**Arcia A., Kabakibi M.** Validity of App-Assisted Functional Assessment Staging of Dementia by Family Caregivers. *Journal of Gerontological Nursing*, 53(1), 8–16. Онлайн-публикация 01.01.2027. [Оригинал издателя](https://journals.healio.com/doi/10.3928/00989134-20261207-02) · [DOI](https://doi.org/10.3928/00989134-20261207-02) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43253000/). Проверено 02.01.2027 по методам, результатам и ограничениям полного текста. Удобная выборка 45 пар в США; один эталонный специалист; визиты разделены 2–9 неделями, ранние стадии 2–3 не представлены. Приложение без ИИ; испытание разговорной модели лишь предложено на будущее. Для § 15.4: различать ICC, точное совпадение, допуск и результат повторной попытки. Эффективность ухода и перенос на российские ДСО не установлены.
